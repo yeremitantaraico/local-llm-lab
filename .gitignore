@@ -1,0 +1,19 @@
+.vscode/
+.vs/
+*.suo
+*.user
+.cursor/
+.idea/
+.DS_Store
+Thumbs.db
+Install.md
+
+# Environment
+.env
+!.env.example
+!.env.development
+
+# Dependencies and build
+node_modules/
+dist/
+coverage/
